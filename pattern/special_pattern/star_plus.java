@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class star_plus {
     public static void main(String[] args) {
-        System.out.println("wap to print starplus pattern in java   :  ");
+        System.out.println("wap to print starplus pattern in java  when n is odd   :  ");
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter rows :");
         int row=sc.nextInt();
